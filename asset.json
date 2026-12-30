@@ -1,0 +1,63 @@
+{
+  "$schema": "https://raw.githubusercontent.com/StoryUniverseStudio/asset-format/v1.5.1/asset.schema.json",
+  "schema": 1,
+  "name": "face-detail",
+  "title": "Face detail",
+  "description": "A Blender effect that adds wrinkles, folds and lip creases to a human face as real shape.",
+  "version": "1.0.0",
+  "type": "effect",
+  "license": "CC0-1.0",
+  "repository": "https://github.com/StoryUniverseStudio/face-detail",
+  "tags": ["age", "character", "face", "human", "lip", "skin", "wrinkle"],
+  "thumbnail": "images/thumbnail.jpg",
+  "blender": {"tested": "5.3"},
+  "interface": {
+    "offers": [
+      {
+        "name": "Face detail",
+        "kind": "node_group",
+        "file": "Face detail.blend",
+        "settings": [
+          {"name": "Age", "type": "number", "default": 30.0, "min": 25.0, "max": 90.0, "description": "In years. Wrinkles grow with it"},
+          {
+            "name": "Wrinkles",
+            "type": "number",
+            "unit": "factor",
+            "default": 1.0,
+            "min": 0.0,
+            "max": 2.0,
+            "description": "How lined the face is for its age"
+          },
+          {"name": "Lip creases", "type": "number", "unit": "factor", "default": 1.0, "min": 0.0, "max": 2.0},
+          {
+            "name": "Unevenness",
+            "type": "number",
+            "unit": "factor",
+            "default": 1.0,
+            "min": 0.0,
+            "max": 2.0,
+            "description": "Slight lumps under the skin"
+          },
+          {
+            "name": "Smile left",
+            "type": "number",
+            "unit": "factor",
+            "default": 0.0,
+            "min": 0.0,
+            "max": 1.0,
+            "description": "Deepens the lines a smile makes"
+          },
+          {"name": "Smile right", "type": "number", "unit": "factor", "default": 0.0, "min": 0.0, "max": 1.0},
+          {"name": "Seed", "type": "integer", "default": 1, "min": 0, "max": 1000, "description": "Different lines for each person"},
+          {
+            "name": "Detail",
+            "type": "choice",
+            "default": "Hero",
+            "choices": ["Hero", "Standard", "Background"],
+            "description": "Hero for close-ups, Standard for a few metres away, Background for filling a scene"
+          }
+        ]
+      }
+    ]
+  }
+}
