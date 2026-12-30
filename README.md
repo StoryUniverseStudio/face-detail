@@ -19,7 +19,7 @@ Made and tested in Blender 5.3 with Cycles. Older versions haven't been tested. 
 
 | Setting | What it does | Range |
 |---|---|---|
-| Age | In years. Wrinkles grow with it | 25 to 90 |
+| Age | In years. Wrinkles grow with it | 18 to 100 |
 | Wrinkles | How lined the face is for its age | 0 to 2 |
 | Lip creases |  | 0 to 2 |
 | Unevenness | Slight lumps under the skin | 0 to 2 |
@@ -59,5 +59,6 @@ This was made with AI assistance, using **Claude Opus 5.6** by [Anthropic](https
 
 ## Versions
 
+- **1.2.0:** Age now runs from 18 to 100. Nothing changes between 25 and 90
 - **1.1.0:** adds Brow up left, Brow up right, Frown and Worry, which deepen the lines on the forehead. The lip colour reaches the corners of the mouth
 - **1.0.0:** first version
