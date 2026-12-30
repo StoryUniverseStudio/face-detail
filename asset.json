@@ -4,7 +4,7 @@
   "name": "face-detail",
   "title": "Face detail",
   "description": "A Blender effect that adds wrinkles, folds and lip creases to a human face as real shape.",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "type": "effect",
   "license": "CC0-1.0",
   "repository": "https://github.com/StoryUniverseStudio/face-detail",
@@ -48,6 +48,34 @@
             "description": "Deepens the lines a smile makes"
           },
           {"name": "Smile right", "type": "number", "unit": "factor", "default": 0.0, "min": 0.0, "max": 1.0},
+          {
+            "name": "Brow up left",
+            "type": "number",
+            "unit": "factor",
+            "default": 0.0,
+            "min": 0.0,
+            "max": 1.0,
+            "description": "Deepens the lines a raised brow makes"
+          },
+          {"name": "Brow up right", "type": "number", "unit": "factor", "default": 0.0, "min": 0.0, "max": 1.0},
+          {
+            "name": "Frown",
+            "type": "number",
+            "unit": "factor",
+            "default": 0.0,
+            "min": 0.0,
+            "max": 1.0,
+            "description": "Deepens the lines between the brows"
+          },
+          {
+            "name": "Worry",
+            "type": "number",
+            "unit": "factor",
+            "default": 0.0,
+            "min": 0.0,
+            "max": 1.0,
+            "description": "Deepens the lines in the middle of the forehead"
+          },
           {"name": "Seed", "type": "integer", "default": 1, "min": 0, "max": 1000, "description": "Different lines for each person"},
           {
             "name": "Detail",
