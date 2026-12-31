@@ -4,7 +4,7 @@
   "name": "face-detail",
   "title": "Face detail",
   "description": "A Blender effect that adds wrinkles, folds and lip creases to a human face as real shape.",
-  "version": "1.2.0",
+  "version": "1.3.0",
   "type": "effect",
   "license": "CC0-1.0",
   "repository": "https://github.com/StoryUniverseStudio/face-detail",
@@ -18,7 +18,7 @@
         "kind": "node_group",
         "file": "Face detail.blend",
         "settings": [
-          {"name": "Age", "type": "number", "default": 30.0, "min": 18.0, "max": 100.0, "description": "In years. Wrinkles grow with it"},
+          {"name": "Age", "type": "number", "default": 30.0, "min": 2.0, "max": 100.0, "description": "In years. Wrinkles grow with it"},
           {
             "name": "Wrinkles",
             "type": "number",
