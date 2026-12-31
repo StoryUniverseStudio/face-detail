@@ -59,6 +59,7 @@ This was made with AI assistance, using **Claude Opus 5.6** by [Anthropic](https
 
 ## Versions
 
+- **1.4.1:** lists the settings that move something. The Blender file is the same. The script that makes it is now in [Asset authoring](https://github.com/StoryUniverseStudio/asset-authoring)
 - **1.4.0:** Age now starts at birth. Nothing changes from 2 up
 - **1.3.0:** Age now starts at 2. Children have almost no lines, and paler lips. Nothing changes from 18 up
 - **1.2.0:** Age now runs from 18 to 100. Nothing changes between 25 and 90

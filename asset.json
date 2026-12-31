@@ -1,10 +1,10 @@
 {
-  "$schema": "https://raw.githubusercontent.com/StoryUniverseStudio/asset-format/v1.6.1/asset.schema.json",
+  "$schema": "https://raw.githubusercontent.com/StoryUniverseStudio/asset-format/v1.7.1/asset.schema.json",
   "schema": 1,
   "name": "face-detail",
   "title": "Face detail",
   "description": "A Blender effect that adds wrinkles, folds and lip creases to a human face as real shape.",
-  "version": "1.4.0",
+  "version": "1.4.1",
   "type": "effect",
   "license": "CC0-1.0",
   "repository": "https://github.com/StoryUniverseStudio/face-detail",
@@ -87,5 +87,13 @@
         ]
       }
     ]
-  }
+  },
+  "movement": [
+    {"offer": {"kind": "node_group", "name": "Face detail"}, "setting": "Smile left", "kind": "shape", "about": "The skin creases"},
+    {"offer": {"kind": "node_group", "name": "Face detail"}, "setting": "Smile right", "kind": "shape", "about": "The skin creases"},
+    {"offer": {"kind": "node_group", "name": "Face detail"}, "setting": "Brow up left", "kind": "shape", "about": "The skin creases"},
+    {"offer": {"kind": "node_group", "name": "Face detail"}, "setting": "Brow up right", "kind": "shape", "about": "The skin creases"},
+    {"offer": {"kind": "node_group", "name": "Face detail"}, "setting": "Frown", "kind": "shape", "about": "The skin creases"},
+    {"offer": {"kind": "node_group", "name": "Face detail"}, "setting": "Worry", "kind": "shape", "about": "The skin creases"}
+  ]
 }

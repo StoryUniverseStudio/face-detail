@@ -8,7 +8,7 @@ A Blender effect that adds wrinkles, folds and lip creases to a human face as re
 
 | File | What it is |
 |---|---|
-| `Face detail.blend` | The node group `Face detail`. **This is the master** |
+| `Face detail.blend` | The node group `Face detail` |
 | `asset.json` | The version, every setting with its limits, and what it needs |
 
 ## Use it from Python
@@ -45,4 +45,4 @@ put(body, group, Age=75.0)
 
 ## Change it
 
-Edit the node group in the Blender file. Keep setting, attribute and material names the same, because [Human head](https://github.com/StoryUniverseStudio/human-head) depends on them. Then follow the shared guide.
+The script is `face-detail/make.py` in [Asset authoring](https://github.com/StoryUniverseStudio/asset-authoring), and `human/README.md` there says what it needs. Change it there, make the Blender file again with its `build.py`, then follow the shared guide. Keep setting, attribute and material names the same, because [Human head](https://github.com/StoryUniverseStudio/human-head) depends on them.
